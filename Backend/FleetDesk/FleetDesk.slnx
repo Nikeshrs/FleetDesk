@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FleetDesk.Application/FleetDesk.Application.csproj" />
+  <Project Path="FleetDesk.Domain/FleetDesk.Domain.csproj" />
+  <Project Path="FleetDesk.Infrastructure/FleetDesk.Infrastructure.csproj" />
+  <Project Path="FleetDesk.WebApi/FleetDesk.WebApi.csproj" />
+</Solution>
